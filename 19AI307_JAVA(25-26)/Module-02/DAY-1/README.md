@@ -25,8 +25,7 @@ RegisterNumber: 212224240057
 ```
 
 ## SOURCE CODE:
-
-```java
+```
 import java.util.Scanner;
 
 class prog {
