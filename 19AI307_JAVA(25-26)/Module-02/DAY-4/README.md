@@ -27,7 +27,7 @@ RegisterNumber: 212224240057
 
 ## SOURCE CODE:
 
-```JAVA
+```
 import java.util.Scanner;
 
 class Sample {
