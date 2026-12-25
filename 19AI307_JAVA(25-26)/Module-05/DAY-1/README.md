@@ -23,7 +23,7 @@ RegisterNumber: 212224240057
 
 ## SOURCE CODE:
 
-```JAVA
+```
 import java.io.FileWriter;
 import java.io.IOException;
 import java.util.Scanner;
